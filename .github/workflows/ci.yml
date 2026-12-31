@@ -25,6 +25,8 @@ jobs:
         with: { go-version-file: go.mod }
       - run: go vet ./...
       - run: go test ./...
+      - run: ./test/install.sh
+        shell: bash
       - if: matrix.os == 'ubuntu-latest'
         run: |
           test -z "$(gofmt -l .)"

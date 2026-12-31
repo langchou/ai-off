@@ -17,11 +17,14 @@ case "$(uname -s)" in
     firefox="C:/Program Files/Mozilla Firefox/firefox.exe" ;;
 esac
 
+# The three browsers don't depend on each other, so they start together.
 check() {
-  local bad=0
-  node test/chromium.mjs "$chrome" chrome "$1" || bad=1
-  node test/chromium.mjs "$edge" edge "$1" || bad=1
-  node test/firefox.mjs "$firefox" "$1" || bad=1
+  local bad=0 out; out=$(mktemp -d)
+  node test/chromium.mjs "$chrome" chrome "$1" > "$out/1" 2>&1 & local a=$!
+  node test/chromium.mjs "$edge" edge "$1" > "$out/2" 2>&1 & local b=$!
+  node test/firefox.mjs "$firefox" "$1" > "$out/3" 2>&1 & local c=$!
+  wait $a || bad=1; wait $b || bad=1; wait $c || bad=1
+  cat "$out"/*; rm -rf "$out"
   return $bad
 }
 

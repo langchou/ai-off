@@ -12,7 +12,8 @@ const [binary, expected] = process.argv.slice(2);
 const dir = mkdtempSync(join(tmpdir(), "ai-off-"));
 const port = 20000 + Math.floor(Math.random() * 20000);
 writeFileSync(join(dir, "user.js"), `user_pref("marionette.port", ${port});\n`);
-const browser = spawn(binary, ["--headless", "--marionette", "--remote-allow-system-access", "--no-remote", "--profile", dir], { stdio: "ignore" });
+const browser = spawn(binary, ["--headless", "--marionette", "--no-remote", "--profile", dir],
+  { stdio: "ignore", env: { ...process.env, MOZ_REMOTE_ALLOW_SYSTEM_ACCESS: "1" } });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Marionette sends "<length>:<json>" both ways.
