@@ -1,0 +1,20 @@
+{
+  "id": "firefox",
+  "name": "Firefox",
+  "installed": {
+    "darwin": ["/Applications/Firefox.app", "$HOME/Applications/Firefox.app"],
+    "windows": ["$ProgramFiles\\Mozilla Firefox\\firefox.exe", "$ProgramFiles(x86)\\Mozilla Firefox\\firefox.exe", "$LOCALAPPDATA\\Mozilla Firefox\\firefox.exe"],
+    "linux": ["/usr/bin/firefox", "/usr/local/bin/firefox", "/usr/lib/firefox/firefox", "/snap/bin/firefox"]
+  },
+  "store": {
+    "darwin": {"type": "profile", "domain": "org.mozilla.firefox", "always": {"EnterprisePoliciesEnabled": true}},
+    "windows": {"type": "registry", "key": "HKLM\\SOFTWARE\\Policies\\Mozilla\\Firefox"},
+    "linux": {"type": "json", "file": "/etc/firefox/policies/policies.json", "under": "policies",
+              "seed": ["/usr/lib/firefox/distribution/policies.json", "/usr/lib64/firefox/distribution/policies.json"]}
+  },
+  "after": "Restart Firefox. Page translation, which runs on your computer, stays available.",
+  "switches": [
+    {"key": "AIControls.Default.Value", "value": "blocked", "name": "Every AI feature: chatbot sidebar, link summaries, tab groups and more", "source": "https://firefox-admin-docs.mozilla.org/reference/policies/aicontrols/"},
+    {"key": "AIControls.Translations.Value", "value": "available", "name": "Page translation stays available", "keep": true, "source": "https://firefox-admin-docs.mozilla.org/reference/policies/aicontrols/"}
+  ]
+}

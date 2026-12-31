@@ -1,0 +1,17 @@
+{
+  "id": "zed",
+  "name": "Zed",
+  "installed": {
+    "darwin": ["/Applications/Zed.app", "$HOME/Applications/Zed.app"],
+    "windows": ["$LOCALAPPDATA\\Programs\\Zed\\Zed.exe"],
+    "linux": ["$HOME/.local/zed.app/bin/zed", "/usr/bin/zed", "/usr/bin/zeditor"]
+  },
+  "store": {
+    "darwin": {"type": "settings", "file": "$HOME/.config/zed/settings.json"},
+    "windows": {"type": "settings", "file": "$APPDATA\\Zed\\settings.json"},
+    "linux": {"type": "settings", "file": "$HOME/.config/zed/settings.json"}
+  },
+  "switches": [
+    {"key": "disable_ai", "value": true, "name": "Agent panel, edit predictions and every other AI feature", "source": "https://zed.dev/docs/reference/all-settings"}
+  ]
+}

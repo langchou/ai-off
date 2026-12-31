@@ -1,0 +1,17 @@
+{
+  "id": "vscode",
+  "name": "VS Code",
+  "installed": {
+    "darwin": ["/Applications/Visual Studio Code.app", "$HOME/Applications/Visual Studio Code.app"],
+    "windows": ["$LOCALAPPDATA\\Programs\\Microsoft VS Code\\Code.exe", "$ProgramFiles\\Microsoft VS Code\\Code.exe"],
+    "linux": ["/usr/share/code/code", "/usr/bin/code", "/snap/bin/code"]
+  },
+  "store": {
+    "darwin": {"type": "settings", "file": "$HOME/Library/Application Support/Code/User/settings.json"},
+    "windows": {"type": "settings", "file": "$APPDATA\\Code\\User\\settings.json"},
+    "linux": {"type": "settings", "file": "$HOME/.config/Code/User/settings.json"}
+  },
+  "switches": [
+    {"key": "chat.disableAIFeatures", "value": true, "name": "Chat, inline suggestions and Copilot", "source": "https://code.visualstudio.com/docs/agents/reference/ai-settings"}
+  ]
+}

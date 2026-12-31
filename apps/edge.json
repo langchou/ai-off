@@ -1,0 +1,30 @@
+{
+  "id": "edge",
+  "name": "Microsoft Edge",
+  "installed": {
+    "darwin": ["/Applications/Microsoft Edge.app", "$HOME/Applications/Microsoft Edge.app"],
+    "windows": ["$ProgramFiles(x86)\\Microsoft\\Edge\\Application\\msedge.exe", "$ProgramFiles\\Microsoft\\Edge\\Application\\msedge.exe"],
+    "linux": ["/opt/microsoft/msedge/msedge"]
+  },
+  "store": {
+    "darwin": {"type": "profile", "domain": "com.microsoft.Edge"},
+    "windows": {"type": "registry", "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge"},
+    "linux": {"type": "json", "file": "/etc/opt/edge/policies/managed/ai-off.json", "also": "/etc/opt/edge/policies/managed/*.json"}
+  },
+  "after": "Restart Edge.",
+  "switches": [
+    {"key": "HubsSidebarEnabled", "value": false, "name": "Sidebar, where Copilot lives", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/hubssidebarenabled"},
+    {"key": "Microsoft365CopilotChatIconEnabled", "value": false, "name": "Copilot button in the toolbar (work accounts)", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/microsoft365copilotchaticonenabled"},
+    {"key": "NewTabPageBingChatEnabled", "value": false, "name": "Copilot on the new tab page", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/newtabpagebingchatenabled"},
+    {"key": "CopilotNewTabPageEnabled", "value": false, "name": "Copilot new tab page (work accounts)", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotnewtabpageenabled"},
+    {"key": "CopilotAddressBarSuggestionsEnabled", "value": false, "name": "Copilot suggestions in the address bar", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotaddressbarsuggestionsenabled"},
+    {"key": "CopilotPageContext", "value": false, "name": "Copilot reading your pages", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotpagecontext"},
+    {"key": "EdgeEntraCopilotPageContext", "value": false, "name": "Copilot reading your pages and history (work accounts)", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/edgeentracopilotpagecontext"},
+    {"key": "ShareBrowsingHistoryWithCopilotSearchAllowed", "value": false, "name": "Sharing history with Copilot Search (work accounts)", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/sharebrowsinghistorywithcopilotsearchallowed"},
+    {"key": "ComposeInlineEnabled", "value": false, "name": "AI writing in text fields", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/composeinlineenabled"},
+    {"key": "GenAILocalFoundationalModelSettings", "value": 1, "name": "On-device AI model (download and storage)", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/genailocalfoundationalmodelsettings"},
+    {"key": "BuiltInAIAPIsEnabled", "value": false, "name": "Websites using the built-in AI model", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/builtinaiapisenabled"},
+    {"key": "EdgeHistoryAISearchEnabled", "value": false, "name": "AI history search", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/edgehistoryaisearchenabled"},
+    {"key": "AIGenThemesEnabled", "value": false, "name": "AI themes", "source": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/aigenthemesenabled"}
+  ]
+}

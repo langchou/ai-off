@@ -1,0 +1,16 @@
+{
+  "id": "windows",
+  "name": "Windows",
+  "installed": {"windows": ["$SystemRoot\\explorer.exe"]},
+  "store": {"windows": {"type": "registry", "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI"}},
+  "after": "Sign out and back in, or restart.",
+  "switches": [
+    {"key": "DisableClickToDo", "value": 1, "name": "Click to Do", "source": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disableclicktodo"},
+    {"key": "DisableAIDataAnalysis", "value": 1, "name": "Recall snapshots", "optin": "recall", "warning": "Windows deletes the Recall snapshots you already have. Undo can't bring them back.", "source": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disableaidataanalysis"},
+    {"key": "DisableSettingsAgent", "value": 1, "name": "AI agent in Settings (Enterprise and Education only)", "source": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disablesettingsagent"},
+    {"key": "DisableCocreator", "value": 1, "at": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint", "name": "Paint: Cocreator", "source": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disablecocreator"},
+    {"key": "DisableGenerativeFill", "value": 1, "at": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint", "name": "Paint: generative fill", "source": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disablegenerativefill"},
+    {"key": "DisableImageCreator", "value": 1, "at": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Paint", "name": "Paint: Image Creator", "source": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disableimagecreator"},
+    {"key": "DisableAIFeatures", "value": 1, "at": "HKLM\\SOFTWARE\\Policies\\WindowsNotepad", "name": "Notepad: AI writing", "source": "https://learn.microsoft.com/en-us/windows/client-management/manage-notepad"}
+  ]
+}

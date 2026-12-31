@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Browsers change every few weeks. Find out before the users do.
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with: { go-version-file: go.mod }
+      - run: go vet ./...
+      - run: go test ./...
+      - if: matrix.os == 'ubuntu-latest'
+        run: |
+          test -z "$(gofmt -l .)"
+          go test -run xxx -fuzz FuzzSettings -fuzztime 30s .
+          go run ./tools/readme -check
+
+  # Turns the switches off on a real system, asks each browser what it sees,
+  # then puts everything back and asks again.
+  browsers:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with: { go-version-file: go.mod }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: go build -o ai-off${{ matrix.os == 'windows-latest' && '.exe' || '' }} .
+      - run: ./test/system.sh

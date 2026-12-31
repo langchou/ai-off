@@ -1,0 +1,5 @@
+ai-off
+ai-off.exe
+*.mobileconfig
+dist/
+testdata/fuzz/

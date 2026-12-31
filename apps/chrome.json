@@ -1,0 +1,32 @@
+{
+  "id": "chrome",
+  "name": "Google Chrome",
+  "installed": {
+    "darwin": ["/Applications/Google Chrome.app", "$HOME/Applications/Google Chrome.app"],
+    "windows": ["$ProgramFiles\\Google\\Chrome\\Application\\chrome.exe", "$ProgramFiles(x86)\\Google\\Chrome\\Application\\chrome.exe", "$LOCALAPPDATA\\Google\\Chrome\\Application\\chrome.exe"],
+    "linux": ["/opt/google/chrome/chrome"]
+  },
+  "store": {
+    "darwin": {"type": "profile", "domain": "com.google.Chrome"},
+    "windows": {"type": "registry", "key": "HKLM\\SOFTWARE\\Policies\\Google\\Chrome"},
+    "linux": {"type": "json", "file": "/etc/opt/chrome/policies/managed/ai-off.json", "also": "/etc/opt/chrome/policies/managed/*.json"}
+  },
+  "after": "Restart Chrome.",
+  "switches": [
+    {"key": "GeminiSettings", "value": 1, "name": "Gemini in Chrome", "source": "https://chromeenterprise.google/policies/#GeminiSettings"},
+    {"key": "AIModeSettings", "value": 1, "name": "AI Mode in the address bar and new tab page", "source": "https://chromeenterprise.google/policies/#AIModeSettings"},
+    {"key": "GenAILocalFoundationalModelSettings", "value": 1, "name": "On-device AI model (download and storage)", "source": "https://chromeenterprise.google/policies/#GenAILocalFoundationalModelSettings"},
+    {"key": "GenAiDefaultSettings", "value": 2, "name": "Default for every other generative AI feature", "source": "https://chromeenterprise.google/policies/#GenAiDefaultSettings"},
+    {"key": "HelpMeWriteSettings", "value": 2, "name": "Help me write", "source": "https://chromeenterprise.google/policies/#HelpMeWriteSettings"},
+    {"key": "SearchContentSharingSettings", "value": 1, "name": "Sharing page content with AI Mode and Lens", "source": "https://chromeenterprise.google/policies/#SearchContentSharingSettings"},
+    {"key": "SmartTabSharingSettings", "value": 1, "name": "Sharing open tabs with AI Mode", "source": "https://chromeenterprise.google/policies/#SmartTabSharingSettings"},
+    {"key": "GeminiActOnWebSettings", "value": 1, "name": "Gemini acting on web pages", "source": "https://chromeenterprise.google/policies/#GeminiActOnWebSettings"},
+    {"key": "GeminiSparkSettings", "value": 1, "name": "Gemini Spark connecting to Chrome", "source": "https://chromeenterprise.google/policies/#GeminiSparkSettings"},
+    {"key": "ThirdPartyAiChatSettings", "value": 1, "name": "Third-party AI chat in the address bar", "source": "https://chromeenterprise.google/policies/#ThirdPartyAiChatSettings"},
+    {"key": "AutofillGenAiSettings", "value": 2, "name": "AI in autofill", "source": "https://chromeenterprise.google/policies/#AutofillGenAiSettings"},
+    {"key": "VoiceTypingSettings", "value": 2, "name": "Talk to type", "source": "https://chromeenterprise.google/policies/#VoiceTypingSettings"},
+    {"key": "TryOnYouSettings", "value": 2, "name": "Try on you (shopping)", "source": "https://chromeenterprise.google/policies/#TryOnYouSettings"},
+    {"key": "CreateThemesSettings", "value": 2, "name": "AI themes", "source": "https://chromeenterprise.google/policies/#CreateThemesSettings"},
+    {"key": "DevToolsGenAiSettings", "value": 2, "name": "AI in DevTools", "source": "https://chromeenterprise.google/policies/#DevToolsGenAiSettings"}
+  ]
+}

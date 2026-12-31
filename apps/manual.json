@@ -1,0 +1,7 @@
+[
+  {"name": "Word, Excel, PowerPoint", "os": ["windows"], "steps": "In each app: File > Options > Copilot, clear Enable Copilot", "source": "https://support.microsoft.com/en-us/privacy/turn-off-copilot-in-microsoft-365-apps"},
+  {"name": "Word, Excel, PowerPoint", "os": ["darwin"], "steps": "In each app: Preferences > Authoring and Proofing Tools > Copilot, clear Enable Copilot", "source": "https://support.microsoft.com/en-us/privacy/turn-off-copilot-in-microsoft-365-apps"},
+  {"name": "Outlook", "os": ["windows", "darwin", "linux"], "steps": "Settings > Copilot (Mac and phone: Quick Settings > Copilot), turn off Turn on Copilot", "source": "https://support.microsoft.com/en-us/privacy/turn-off-copilot-in-microsoft-365-apps"},
+  {"name": "Gmail, Chat, Meet", "os": ["windows", "darwin", "linux"], "steps": "Settings > See all settings, clear Turn on smart features in Gmail, Chat, and Meet", "source": "https://support.google.com/mail/answer/15604322"},
+  {"name": "Apple Intelligence", "os": ["darwin"], "steps": "macOS 27 has no single switch. Apple lists the setting for each feature", "source": "https://support.apple.com/guide/mac-help/mchlb2e44f94/mac"}
+]

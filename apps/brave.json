@@ -1,0 +1,19 @@
+{
+  "id": "brave",
+  "name": "Brave",
+  "installed": {
+    "darwin": ["/Applications/Brave Browser.app", "$HOME/Applications/Brave Browser.app"],
+    "windows": ["$ProgramFiles\\BraveSoftware\\Brave-Browser\\Application\\brave.exe", "$ProgramFiles(x86)\\BraveSoftware\\Brave-Browser\\Application\\brave.exe", "$LOCALAPPDATA\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"],
+    "linux": ["/opt/brave.com/brave/brave"]
+  },
+  "store": {
+    "darwin": {"type": "profile", "domain": "com.brave.Browser"},
+    "windows": {"type": "registry", "key": "HKLM\\SOFTWARE\\Policies\\BraveSoftware\\Brave"},
+    "linux": {"type": "json", "file": "/etc/brave/policies/managed/ai-off.json", "also": "/etc/brave/policies/managed/*.json"}
+  },
+  "after": "Restart Brave.",
+  "switches": [
+    {"key": "BraveAIChatEnabled", "value": false, "name": "Leo, the AI assistant", "source": "https://github.com/brave/brave-core/blob/master/components/policy/resources/templates/policy_definitions/BraveSoftware/BraveAIChatEnabled.yaml"},
+    {"key": "BraveLocalAIEnabled", "value": false, "name": "On-device AI", "source": "https://github.com/brave/brave-core/blob/master/components/policy/resources/templates/policy_definitions/BraveSoftware/BraveLocalAIEnabled.yaml"}
+  ]
+}
