@@ -12,6 +12,7 @@ import (
 	"os/exec"
 	"path/filepath"
 	"runtime"
+	"runtime/debug"
 	"slices"
 	"strings"
 	"time"
@@ -89,6 +90,10 @@ func run(args []string) error {
 		names, args = append(names, args[0]), args[1:]
 	}
 	if *showVersion {
+		// A build from go install has no version of its own, but Go knows it.
+		if info, ok := debug.ReadBuildInfo(); ok && version == "dev" && info.Main.Version != "" {
+			version = info.Main.Version
+		}
 		fmt.Println("ai-off", version)
 		return nil
 	}
