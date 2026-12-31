@@ -1,7 +1,6 @@
-"""Draws docs/demo.svg from a real run of ai-off.
+"""Draws docs/demo.svg from docs/demo.txt, what a plain run on Windows prints, with long lists cut.
 
-    ai-off > run.txt        (or copy it from a CI log)
-    python3 docs/demo.py < run.txt > docs/demo.svg
+    python3 docs/demo.py < docs/demo.txt > docs/demo.svg
 """
 import sys
 from html import escape

@@ -1,0 +1,26 @@
+$ ai-off
+
+  Windows
+    ● Click to Do
+    ● Notepad: AI writing
+    … 4 more
+  Google Chrome
+    ● Gemini in Chrome
+    ● AI Mode in the address bar and new tab page
+    ● On-device AI model (download and storage)
+    … 11 more
+  Microsoft Edge
+    ● Sidebar, where Copilot lives
+    ● Copilot reading your pages
+    … 11 more
+  Firefox
+    ● Every AI feature: chatbot sidebar, link summaries, tab groups and more
+
+Turn off these 34? [y/N] y
+
+  ✓ Windows
+  ✓ Google Chrome
+  ✓ Microsoft Edge
+  ✓ Firefox
+
+Changed your mind? ai-off undo puts everything back.

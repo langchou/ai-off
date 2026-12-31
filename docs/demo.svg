@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="628" viewBox="0 0 760 628" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">
+<rect width="760" height="628" rx="10" fill="#16181d"/>
+<circle cx="26" cy="24" r="6" fill="#3a3e47"/><circle cx="46" cy="24" r="6" fill="#3a3e47"/><circle cx="66" cy="24" r="6" fill="#3a3e47"/>
+<text x="24.0" y="79" fill="#5fd38d">$</text>
+<text x="40.9" y="79" fill="#e6e6e6" font-weight="700">ai-off</text>
+<text x="40.9" y="121" fill="#e6e6e6" font-weight="700">Windows</text>
+<text x="57.7" y="142" fill="#ff6b6b">●</text>
+<text x="74.6" y="142" fill="#e6e6e6" font-weight="400">Click to Do</text>
+<text x="57.7" y="163" fill="#ff6b6b">●</text>
+<text x="74.6" y="163" fill="#e6e6e6" font-weight="400">Notepad: AI writing</text>
+<text x="57.7" y="184" fill="#8b8f98" font-weight="400">… 4 more</text>
+<text x="40.9" y="205" fill="#e6e6e6" font-weight="700">Google Chrome</text>
+<text x="57.7" y="226" fill="#ff6b6b">●</text>
+<text x="74.6" y="226" fill="#e6e6e6" font-weight="400">Gemini in Chrome</text>
+<text x="57.7" y="247" fill="#ff6b6b">●</text>
+<text x="74.6" y="247" fill="#e6e6e6" font-weight="400">AI Mode in the address bar and new tab page</text>
+<text x="57.7" y="268" fill="#ff6b6b">●</text>
+<text x="74.6" y="268" fill="#e6e6e6" font-weight="400">On-device AI model (download and storage)</text>
+<text x="57.7" y="289" fill="#8b8f98" font-weight="400">… 11 more</text>
+<text x="40.9" y="310" fill="#e6e6e6" font-weight="700">Microsoft Edge</text>
+<text x="57.7" y="331" fill="#ff6b6b">●</text>
+<text x="74.6" y="331" fill="#e6e6e6" font-weight="400">Sidebar, where Copilot lives</text>
+<text x="57.7" y="352" fill="#ff6b6b">●</text>
+<text x="74.6" y="352" fill="#e6e6e6" font-weight="400">Copilot reading your pages</text>
+<text x="57.7" y="373" fill="#8b8f98" font-weight="400">… 11 more</text>
+<text x="40.9" y="394" fill="#e6e6e6" font-weight="700">Firefox</text>
+<text x="57.7" y="415" fill="#ff6b6b">●</text>
+<text x="74.6" y="415" fill="#e6e6e6" font-weight="400">Every AI feature: chatbot sidebar, link summaries, tab groups and more</text>
+<text x="24.0" y="457" fill="#e6e6e6" font-weight="400">Turn off these 34? [y/N] y</text>
+<text x="40.9" y="499" fill="#5fd38d">✓</text>
+<text x="57.7" y="499" fill="#e6e6e6" font-weight="400">Windows</text>
+<text x="40.9" y="520" fill="#5fd38d">✓</text>
+<text x="57.7" y="520" fill="#e6e6e6" font-weight="400">Google Chrome</text>
+<text x="40.9" y="541" fill="#5fd38d">✓</text>
+<text x="57.7" y="541" fill="#e6e6e6" font-weight="400">Microsoft Edge</text>
+<text x="40.9" y="562" fill="#5fd38d">✓</text>
+<text x="57.7" y="562" fill="#e6e6e6" font-weight="400">Firefox</text>
+<text x="24.0" y="604" fill="#e6e6e6" font-weight="400">Changed your mind? ai-off undo puts everything back.</text>
+</svg>
