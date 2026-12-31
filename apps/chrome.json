@@ -16,7 +16,6 @@
     {"key": "GeminiSettings", "value": 1, "name": "Gemini in Chrome", "source": "https://chromeenterprise.google/policies/#GeminiSettings"},
     {"key": "AIModeSettings", "value": 1, "name": "AI Mode in the address bar and new tab page", "source": "https://chromeenterprise.google/policies/#AIModeSettings"},
     {"key": "GenAILocalFoundationalModelSettings", "value": 1, "name": "On-device AI model (download and storage)", "source": "https://chromeenterprise.google/policies/#GenAILocalFoundationalModelSettings"},
-    {"key": "GenAiDefaultSettings", "value": 2, "name": "Default for every other generative AI feature", "source": "https://chromeenterprise.google/policies/#GenAiDefaultSettings"},
     {"key": "HelpMeWriteSettings", "value": 2, "name": "Help me write", "source": "https://chromeenterprise.google/policies/#HelpMeWriteSettings"},
     {"key": "SearchContentSharingSettings", "value": 1, "name": "Sharing page content with AI Mode and Lens", "source": "https://chromeenterprise.google/policies/#SearchContentSharingSettings"},
     {"key": "SmartTabSharingSettings", "value": 1, "name": "Sharing open tabs with AI Mode", "source": "https://chromeenterprise.google/policies/#SmartTabSharingSettings"},

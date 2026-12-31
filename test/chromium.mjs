@@ -33,7 +33,8 @@ const read = `(() => {
     for (const e of root.querySelectorAll("*")) {
       if (e.localName === "policy-row" && e.policy?.name) {
         const { name, value, error, warning, level } = e.policy;
-        rows.push({ name, value, error, warning, level });
+        // Chrome gives the level as a number: 0 is recommended, 1 is mandatory.
+        rows.push({ name, value, error, warning, level: level === 1 ? "mandatory" : level });
       }
       if (e.shadowRoot) walk(e.shadowRoot);
     }
